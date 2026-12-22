@@ -17,4 +17,15 @@ Supervised by Dr. Naznin Sultana, Associate Professor, Department of CSE, Daffod
 ## Author
 Md. Ridwan — B.Sc. in Computer Science and Engineering, Daffodil International University (2024). Interests: robust and explainable computer vision, domain shift, efficient deep learning.
 
-_Notebook code will be added shortly._
+## Results
+
+Results on raw ornamental fish images:
+
+- InceptionV3: test accuracy 99.9%
+- MobileNet: test accuracy 99.2%
+- ResNet50: best validation accuracy 81.8%
+- VGG16: validation accuracy 72.7%
+
+
+
+
